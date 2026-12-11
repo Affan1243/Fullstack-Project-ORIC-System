@@ -1,0 +1,13 @@
+.tableFrame { border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); min-width: 0; }
+.scroll { overflow: auto; max-height: 30rem; border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.tableFrame table { width: 100%; border-collapse: separate; border-spacing: 0; text-align: left; font-size: var(--text-sm); }
+.tableFrame th, .tableFrame td { padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--border); }
+.tableFrame th { position: sticky; top: 0; background: var(--muted-surface); color: var(--muted); font-weight: var(--weight-semibold); white-space: nowrap; }
+.tableFrame tr:last-child td { border-bottom: 0; }
+.tableFrame tbody tr:hover { background: var(--canvas); }
+.tableFrame th button { display: inline-flex; align-items: center; gap: var(--space-2); border: 0; background: transparent; padding: 0; color: inherit; font: inherit; }
+.tableFrame th button:hover { color: var(--primary); }
+.footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-2); padding: var(--space-3) var(--space-4); border-top: 1px solid var(--border); color: var(--muted); font-size: var(--text-sm); }
+
+.pagination { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--muted); }
+.pagination span { margin-right: var(--space-2); }

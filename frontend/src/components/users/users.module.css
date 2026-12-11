@@ -1,0 +1,2 @@
+.statusSwitch[aria-checked="true"] { color: var(--success); background: var(--success-soft); }
+.statusSwitch[aria-checked="false"] { color: var(--muted); background: var(--muted-surface); }

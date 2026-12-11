@@ -1,0 +1,12 @@
+.dialog { width: min(32rem, calc(100% - var(--space-8))); max-height: calc(100% - var(--space-8)); padding: 0; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); }
+.dialog[open] { animation: enter var(--transition) both; }
+.dialog::backdrop { background: var(--scrim); }
+.dialogInner { padding: var(--space-6); }
+.dialogHeader { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.dialogHeader h2 { font-size: var(--text-xl); }
+.dialogBody { margin-top: var(--space-4); color: var(--muted); font-size: var(--text-sm); }
+.dialogFooter { margin-top: var(--space-6); display: flex; gap: var(--space-2); justify-content: flex-end; flex-wrap: wrap; }
+.drawer { inset: 0 auto 0 0; margin: 0; height: 100%; max-height: 100%; width: min(23rem, calc(100% - var(--space-8))); border-radius: 0 var(--radius-xl) var(--radius-xl) 0; }
+.drawer[open] { animation-name: slide; }
+@keyframes enter { from { opacity: 0; transform: translateY(5px); } }
+@keyframes slide { from { opacity: 0; transform: translateX(-12px); } }

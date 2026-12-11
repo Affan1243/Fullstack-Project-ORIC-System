@@ -1,0 +1,7 @@
+.menuTrigger { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-1); border: 0; border-radius: var(--radius-md); color: var(--muted); background: transparent; }
+.menuTrigger:hover, .menuTrigger[aria-expanded="true"] { color: var(--ink); background: var(--muted-surface); }
+.menu { position: fixed; z-index: var(--z-dropdown); display: grid; min-width: 10rem; max-width: calc(100vw - 16px); max-height: calc(100dvh - 16px); overflow: auto; padding: var(--space-1); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-md); }
+.menu button { display: flex; align-items: center; gap: var(--space-2); text-align: left; padding: var(--space-2) var(--space-3); border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--ink); font-size: var(--text-sm); }
+.menu button:focus, .menu button:hover:not(:disabled) { background: var(--muted-surface); outline-offset: -2px; }
+.menu button:disabled { opacity: .55; }
+.menu .dangerItem { color: var(--danger); }
