@@ -1,0 +1,11 @@
+.heading { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
+.title { overflow-wrap: anywhere; }
+.funding { border-top: 1px solid var(--border); padding-top: var(--space-3); font-size: var(--text-sm); color: var(--muted); }
+.funding strong { color: var(--ink); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); gap: var(--space-4); }
+
+.filter { max-width: 19rem; }
+
+.tabs [role="tablist"] { flex-wrap: wrap; }
+.tabs [role="tabpanel"] { color: var(--ink); font-size: var(--text-base); }
